@@ -1,4 +1,4 @@
-## Maintained branches:
+## Maintained branches
 
 - **ni/priv**: This is a single branch for all changes that _won't_ ever be upstreamed, such as NI specific styling.
 - **ni/pub/\<topic-branch\>**: These are separate topic branches for changes we intend to upstream. After development on a branch is finished, we should open a PR merging it into grafana/grafana's main. If the community accepts it, we should delete the topic branch after uptaking a Grafana tagged version that contains the change. If the change is rejected, we should apply the topic branch to ni/priv and delete it.
