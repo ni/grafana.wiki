@@ -1,1 +1,0 @@
-[Branching policy](https://github.com/ni/grafana/wiki/Branching-policy)
